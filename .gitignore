@@ -1,0 +1,27 @@
+# ───────── Material de trabajo (la web NO lo usa) ─────────
+# Originales pesados del cliente: la web usa las versiones optimizadas de assets/img/
+/imagenes/
+/equipo/
+/local/
+/logo/
+
+# ───────── Herramientas del equipo / editor ─────────
+/.claude/
+/.vscode/
+
+# ───────── Notas internas del proyecto (repositorio público) ─────────
+/prompt.md
+/CLAUDE.md
+/PRODUCT.md
+
+# ───────── Basura del sistema y secretos (por si aparecen después) ─────────
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+node_modules/
+.env
+.env.*
+*.pem
+*.key
+*.zip
